@@ -1,5 +1,5 @@
-Welcome to the Scopos Labs wiki!
+# Welcome to the Scopos Labs wiki!
 
-# Description of python examples:
+## Description of python examples:
 
-# Description of C# using BabelFish examples:
+## Description of C# using BabelFish examples:
