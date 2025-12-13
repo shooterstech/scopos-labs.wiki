@@ -1,5 +1,15 @@
 # Welcome to the Scopos Labs wiki!
 
+## Description of C# using BabelFish examples:
+
+* [Command Line Examples](https://github.com/shooterstech/scopos-labs/tree/master/csharp/Command%20Line%20Examples): Provides examples of using BabelFish (Scopos' NuGet package for its REST API). 
+  * [Match API](https://github.com/shooterstech/scopos-labs/blob/master/csharp/Command%20Line%20Examples/Match%20API%20Example/Program.cs): Looks up information about a match, retrieves a list of the primary Result Lists, and displays the top three participants for each.
+  * [Score History API](https://github.com/shooterstech/scopos-labs/blob/master/csharp/Command%20Line%20Examples/Score%20History%20Example/Program.cs): Looks up all of the public matches an athlete shot in and displays their scores.
+  * [Definitions API](https://github.com/shooterstech/scopos-labs/blob/master/csharp/Command%20Line%20Examples/Definition%20API%20Example/Program.cs): Looks up a COURSE OF FIRE, lists the Stage level events, and then lists the range commands.
+  * [Shot Input](https://github.com/shooterstech/scopos-labs/blob/master/csharp/Command%20Line%20Examples/Shot%20Input%20Example/Program.cs): Submits a series of simulated shots (and scores) to an Orion match.
+
+* [Orion Results to Excel](https://github.com/shooterstech/scopos-labs/tree/master/csharp/MatchResultsToExcel): This C-Sharp project reads in Result List data, from the Scopos REST API and generates an Excel file.
+
 ## Description of python examples:
 * [Hello Coffee](https://github.com/shooterstech/scopos-labs/tree/master/python/hello-coffee): Our take on a 'Hello World' project, that returns the number of cups of coffee Scopos engineers have consumed since they started working on Athena.
 
@@ -9,8 +19,3 @@
 ![](https://github.com/shooterstech/scopos-labs/blob/master/python/graph-shots-over-match/ExampleFigure.png)
 
 
-## Description of C# using BabelFish examples:
-
-* [Orion Results to Excel](https://github.com/shooterstech/scopos-labs/tree/master/csharp/MatchResultsToExcel): This C-Sharp project reads in Result List data, from the Scopos REST API and generates an Excel file.
-
-* [Command Line Examples](https://github.com/shooterstech/scopos-labs/tree/master/csharp/Command%20Line%20Examples): Provides three examples of using BabelFish (Scopos' NuGet package for its REST API). One each for the Match API, Score History API, and Definitions API.
